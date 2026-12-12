@@ -17,7 +17,7 @@
 
 ## التشغيل
 
-افتح `index.html` في أي متصفح، أو من لينك GitHub Pages.
+افتح `index.html` في أي متصفح، أو من لينك GitHub Pages: <https://ezzayeg.github.io/ezzay-tips/>
 
 ## تطبيق الأندرويد (APK)
 
@@ -37,4 +37,4 @@
 
 A single-file Arabic (Egyptian dialect) tips web app: 122 practical tips across 11 categories, with instant Arabic search, saved tips on the device, a shareable link for every tip, offline support, and a mobile-first RTL layout. No account, no tracking — everything stays on your device.
 
-Open `index.html` in any browser, or use the GitHub Pages link.
+Open `index.html` in any browser, or use GitHub Pages: <https://ezzayeg.github.io/ezzay-tips/>
