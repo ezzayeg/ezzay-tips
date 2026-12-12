@@ -19,6 +19,10 @@
 
 افتح `index.html` في أي متصفح، أو من لينك GitHub Pages.
 
+## تطبيق الأندرويد (APK)
+
+نسخة APK جاهزة للتحميل من صفحة الـReleases: <https://github.com/ezzayeg/ezzay-tips/releases/latest> — نزّل `ezzay-tips-1.0.apk` وافتحه على الأندرويد (لازم تسمح بالتثبيت من مصدر غير معروف).
+
 ## القناة
 
 - TikTok: <https://www.tiktok.com/@ezzay.eg>
